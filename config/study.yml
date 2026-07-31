@@ -1,0 +1,36 @@
+project:
+  id: STRUCT-KINASE-TNBC
+  status: in_progress
+  random_seed: 20260730
+
+targets:
+  EGFR:
+    uniprot: P00533
+    gene_class: RTK
+  PTK2:
+    uniprot: Q05397
+    gene_class: NRTK
+
+variant_scoring:
+  weights:
+    frequency: 0.25
+    functional_damage: 0.25
+    kinase_proximity: 0.30
+    clinical_evidence: 0.20
+  missing_value: 0.0
+
+molecular_dynamics:
+  temperature_k: 310
+  pressure_bar: 1.0
+  ionic_strength_molar: 0.15
+  timestep_ps: 0.002
+  pilot_duration_ns: 50
+  production_duration_ns: 100
+  replicates: 3
+
+quality_control:
+  redocking_rmsd_threshold_angstrom: 2.0
+  minimum_independent_replicates: 3
+  require_experimental_structure_first: true
+  require_alphafold_confidence_review: true
+

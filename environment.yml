@@ -1,0 +1,21 @@
+name: struct-kinase-tnbc
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - gromacs>=2024
+  - openbabel
+  - rdkit
+  - numpy
+  - pandas
+  - pyyaml
+  - matplotlib
+  - seaborn
+  - mdanalysis
+  - jupyterlab
+  - pytest
+  - ruff
+  - pip:
+      - -e .
+

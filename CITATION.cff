@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the archived release."
+title: "STRUCT-KINASE-TNBC"
+type: software
+authors:
+  - family-names: "Islam"
+    given-names: "Md Tariqul"
+repository-code: "https://github.com/mtariqi/struct-kinase-tnbc"
+license: MIT
+version: 0.1.0
+date-released: 2026-07-30
+keywords:
+  - structural bioinformatics
+  - molecular dynamics
+  - triple-negative breast cancer
+  - EGFR
+  - PTK2
+

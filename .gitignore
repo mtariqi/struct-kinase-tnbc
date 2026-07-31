@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.venv/
+
+# Editors and notebooks
+.idea/
+.vscode/
+.ipynb_checkpoints/
+
+# Molecular structures and trajectories
+*.xtc
+*.trr
+*.tpr
+*.cpt
+*.edr
+*.xvg
+*.gro
+*.top
+*.itp
+*.dcd
+*.nc
+
+# Generated or downloaded data
+data/raw/*
+data/processed/*
+structures/*
+ligands/processed/*
+results/figures/*
+results/tables/*
+results/logs/*
+
+# Preserve directory placeholders
+!.gitkeep
+

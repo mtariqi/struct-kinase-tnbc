@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "struct-kinase-tnbc"
+version = "0.1.0"
+description = "Reproducible structural bioinformatics workflow for EGFR and PTK2/FAK in TNBC."
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+authors = [{name = "Md Tariqul Islam"}]
+dependencies = [
+  "click>=8.1",
+  "numpy>=1.26",
+  "pandas>=2.2",
+  "pyyaml>=6.0",
+]
+
+[project.optional-dependencies]
+analysis = ["MDAnalysis>=2.7", "matplotlib>=3.8", "seaborn>=0.13"]
+dev = ["pytest>=8", "ruff>=0.5"]
+
+[project.scripts]
+struct-kinase = "struct_kinase_tnbc.cli:cli"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 88
+target-version = "py311"
+

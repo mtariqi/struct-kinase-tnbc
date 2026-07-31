@@ -1,0 +1,25 @@
+title                    = NPT equilibration
+define                   = -DPOSRES
+integrator               = md
+dt                       = 0.002
+nsteps                   = 50000
+continuation             = yes
+constraint-algorithm     = lincs
+constraints              = h-bonds
+cutoff-scheme            = Verlet
+nstlist                  = 20
+coulombtype              = PME
+rcoulomb                 = 1.0
+rvdw                     = 1.0
+tcoupl                   = V-rescale
+tc-grps                  = Protein_LIG Water_and_ions
+tau-t                    = 0.1 0.1
+ref-t                    = 310 310
+pcoupl                   = C-rescale
+pcoupltype               = isotropic
+tau-p                    = 2.0
+ref-p                    = 1.0
+compressibility          = 4.5e-5
+gen-vel                  = no
+pbc                      = xyz
+

@@ -1,0 +1,5 @@
+gene,variant,frequency,functional_damage,kinase_proximity,clinical_evidence,evidence_scope,source_id
+EGFR,EXAMPLE_A,0.60,0.80,0.95,0.40,demonstration_only,replace_with_source
+EGFR,EXAMPLE_B,0.25,0.45,0.30,0.20,demonstration_only,replace_with_source
+PTK2,EXAMPLE_C,0.35,0.70,0.85,0.30,demonstration_only,replace_with_source
+
