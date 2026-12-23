@@ -1,3 +1,11 @@
+# ==============================================================================
+# Project     : struct-kinase-tnbc
+# File        : tests/test_xvg.py
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
+# ==============================================================================
+
 import numpy as np
 
 from struct_kinase_tnbc.xvg import summarize_xvg
