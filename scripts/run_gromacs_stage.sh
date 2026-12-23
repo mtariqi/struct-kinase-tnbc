@@ -1,4 +1,12 @@
 #!/usr/bin/env bash
+# ==============================================================================
+# Project     : struct-kinase-tnbc
+# File        : scripts/run_gromacs_stage.sh
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
+# ==============================================================================
+
 set -euo pipefail
 
 if [[ $# -ne 4 ]]; then

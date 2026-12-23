@@ -1,3 +1,11 @@
+# ==============================================================================
+# Project     : struct-kinase-tnbc
+# File        : tests/test_variants.py
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
+# ==============================================================================
+
 import pandas as pd
 import pytest
 
